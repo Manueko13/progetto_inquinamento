@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoAction - Approfondimento</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/">🌍 Cause dell'Inquinamento</a>
+        <a href="/soluzioni">🌱 Come Rimediare</a>
+    </nav>
+
+    <header class="hero">
+        <h1>{{ dati.titolo }}</h1>
+        <p>{{ dati.sottotitolo }}</p>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Cosa c'è da sapere nel dettaglio</h2>
+            <p>{{ dati.testo }}</p>
+            
+            <div class="box-dato">
+                <strong>📊 Lo sapevi che?</strong> {{ dati.dato_chiave }}
+            </div>
+
+            <br>
+            <a href="/" class="btn">⬅ Torna alle Cause</a>
+            <a href="/soluzioni" class="btn btn-verde">Scopri come rimediare ➡</a>
+        </div>
+    </main>
+</body>
+</html>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoAction - Le Cause dell'Inquinamento</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/">🌍 Cause dell'Inquinamento</a>
+        <a href="/soluzioni">🌱 Come Rimediare</a>
+    </nav>
+
+    <header class="hero">
+        <h1>L'inquinamento: perché sta succedendo?</h1>
+        <p>Ogni giorno le attività umane rilasciano sostanze dannose nell'aria, nell'acqua e nel suolo. Clicca sui tasti per approfondire ogni causa.</p>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>🏭 1. Combustibili fossili e trasporti</h2>
+            <p>Auto, aerei, navi e centrali elettriche bruciano petrolio, carbone e gas rilasciando gas serra nell'atmosfera.</p>
+            <a href="/approfondimento/combustibili" class="btn">Approfondisci ➡</a>
+        </div>
+
+        <div class="card">
+            <h2>🥤 2. Plastica monouso e rifiuti</h2>
+            <p>Ogni anno milioni di tonnellate di plastica finiscono negli oceani trasformandosi in microplastiche.</p>
+            <a href="/approfondimento/plastica" class="btn">Approfondisci ➡</a>
+        </div>
+
+        <div class="card">
+            <h2>🌳 3. Deforestazione</h2>
+            <p>Tagliare intere foreste elimina gli alberi, i polmoni della Terra capaci di assorbire la CO₂.</p>
+            <a href="/approfondimento/deforestazione" class="btn">Approfondisci ➡</a>
+        </div>
+
+        <div class="card">
+            <h2>🧪 4. Scarichi industriali e agricoli</h2>
+            <p>Pesticidi chimici e rifiuti delle fabbriche finiscono nei fiumi inquinando l'acqua potabile.</p>
+            <a href="/approfondimento/acqua" class="btn">Approfondisci ➡</a>
+        </div>
+    </main>
+</body>
+</html>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
