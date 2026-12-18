@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta name="google-site-verification" content="M65Nd5cr05g-PLcmeh5SAot4aU3y9qj5pUFSzFO79oc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoAction - Le Cause dell'Inquinamento</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -13,6 +13,7 @@
     </nav>
 
     <header class="hero">
+        <img src="{{ url_for('static', filename='plastica_bottiglia.png') }}" alt="Bottiglia di plastica" class="hero-img">
         <h1>L'inquinamento: perché sta succedendo?</h1>
         <p>Ogni giorno le attività umane rilasciano sostanze dannose nell'aria, nell'acqua e nel suolo. Clicca sui tasti per approfondire ogni causa.</p>
     </header>
@@ -44,5 +45,3 @@
     </main>
 </body>
 </html>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
